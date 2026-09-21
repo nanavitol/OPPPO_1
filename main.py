@@ -9,10 +9,10 @@ file = open('input.txt','r')
 container = []
 
 for line in file:
-    line = line.split(';')
+    line = line.strip().split(';')
     if line[0]=='ADD': add(line,container)
     elif line[0]=='REM' : rem(line,container)
     elif line[0]=='PRINT': print_obj(line,container)
     else: print(f'неправильная строка: {line}')
 
-print(container)
+file.close()

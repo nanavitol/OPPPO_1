@@ -22,7 +22,7 @@ class Book(ABC):
             self.__year = 0
 
     def get_lang(self):
-        return self.__lang.name
+        return self.__lang
     def get_year(self):
         return self.__year
 

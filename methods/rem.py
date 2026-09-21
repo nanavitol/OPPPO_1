@@ -48,3 +48,4 @@ def rem(line,container):
         for obj in container.copy():
             if obj.get_lang().name == line[2]:
                 container.remove(obj)
+                del obj

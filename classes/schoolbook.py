@@ -12,4 +12,4 @@ class Schoolbook(Book):
             self.__grade = 0
 
     def print_obj(self):
-            print(f'язык: {self.__lang}; год: {self.__year}, предмет: {self.__subject}, класс: {self.__grade}')
+        print(f'язык: {self.get_lang().value}; год: {self.get_year()}, предмет: {self.__subject}, класс: {self.__grade}')

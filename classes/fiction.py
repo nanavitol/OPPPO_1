@@ -7,4 +7,4 @@ class Fiction(Book):
         self.__autor = autor
 
     def print_obj(self):
-        print(f'язык: {self.__lang}; год: {self.__year}, жанр: {self.__genre}, автор: {self.__autor}')
+        print(f'язык: {self.get_lang().value}; год: {self.get_year()}, жанр: {self.__genre}, автор: {self.__autor}')
