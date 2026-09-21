@@ -15,8 +15,19 @@ class Book(ABC):
         else:
             print ('неверный язык')
             self.__lang=Language.ERROR
-        if year>0 and year<2027:
-            self.__year=year
+        if int(year)>0 and int(year)<2027:
+            self.__year=int(year)
         else:
             print('неверный год')
             self.__year = 0
+
+    def get_lang(self):
+        return self.__lang.name
+    def get_year(self):
+        return self.__year
+
+    def print_obj(self):
+            print(f'язык: {self.__lang}; год: {self.__year}')
+
+    def __del__(self):
+        pass

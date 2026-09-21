@@ -1,4 +1,4 @@
-from books import Book, Language
+from classes.books import Book, Language
 
 class Schoolbook(Book):
     def __init__(self, lang: Language, year: int, subject:str, grade:int):
@@ -10,3 +10,6 @@ class Schoolbook(Book):
         else:
             print('неверный класс')
             self.__grade = 0
+
+    def print_obj(self):
+            print(f'язык: {self.__lang}; год: {self.__year}, предмет: {self.__subject}, класс: {self.__grade}')
