@@ -1,0 +1,12 @@
+from books import Book, Language
+
+class Schoolbook(Book):
+    def __init__(self, lang: Language, year: int, subject:str, grade:int):
+        super().__init__(lang, year)
+        self.__subject = subject
+
+        if grade > 0 and grade<=11:
+            self.__grade = grade
+        else:
+            print('неверный класс')
+            self.__grade = 0
