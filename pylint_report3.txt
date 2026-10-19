@@ -1,0 +1,25 @@
+************* Module classes.books
+classes/books.py:6:0: C0115: Missing class docstring (missing-class-docstring)
+classes/books.py:15:0: C0115: Missing class docstring (missing-class-docstring)
+classes/books.py:28:4: C0116: Missing function or method docstring (missing-function-docstring)
+classes/books.py:31:4: C0116: Missing function or method docstring (missing-function-docstring)
+classes/books.py:34:4: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module classes.schoolbook
+classes/schoolbook.py:5:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module classes.scientific
+classes/scientific.py:13:0: C0301: Line too long (122/100) (line-too-long)
+classes/scientific.py:5:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module classes.fiction
+classes/fiction.py:13:0: C0301: Line too long (113/100) (line-too-long)
+classes/fiction.py:5:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module methods.add
+methods/add.py:8:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module methods.print
+methods/print.py:2:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module methods.rem
+methods/rem.py:2:0: C0116: Missing function or method docstring (missing-function-docstring)
+methods/rem.py:2:0: R0912: Too many branches (16/12) (too-many-branches)
+
+------------------------------------------------------------------
+Your code has been rated at 8.77/10 (previous run: 7.28/10, +1.49)
+

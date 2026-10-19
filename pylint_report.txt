@@ -1,0 +1,59 @@
+************* Module classes.books
+classes/books.py:31:0: W0311: Bad indentation. Found 12 spaces, expected 8 (bad-indentation)
+classes/books.py:34:0: C0304: Final newline missing (missing-final-newline)
+classes/books.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+classes/books.py:4:0: C0115: Missing class docstring (missing-class-docstring)
+classes/books.py:12:0: C0115: Missing class docstring (missing-class-docstring)
+classes/books.py:25:4: C0116: Missing function or method docstring (missing-function-docstring)
+classes/books.py:27:4: C0116: Missing function or method docstring (missing-function-docstring)
+classes/books.py:30:4: C0116: Missing function or method docstring (missing-function-docstring)
+classes/books.py:1:0: W0611: Unused abstractmethod imported from abc (unused-import)
+************* Module classes.schoolbook
+classes/schoolbook.py:15:0: C0304: Final newline missing (missing-final-newline)
+classes/schoolbook.py:15:0: C0301: Line too long (121/100) (line-too-long)
+classes/schoolbook.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+classes/schoolbook.py:3:0: C0115: Missing class docstring (missing-class-docstring)
+classes/schoolbook.py:8:11: R1716: Simplify chained comparison between the operands: 0 < grade <= 11 (chained-comparison)
+************* Module classes.scientific
+classes/scientific.py:10:0: C0304: Final newline missing (missing-final-newline)
+classes/scientific.py:10:0: C0301: Line too long (125/100) (line-too-long)
+classes/scientific.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+classes/scientific.py:3:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module classes.fiction
+classes/fiction.py:10:0: C0304: Final newline missing (missing-final-newline)
+classes/fiction.py:10:0: C0301: Line too long (116/100) (line-too-long)
+classes/fiction.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+classes/fiction.py:3:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module methods.add
+methods/add.py:15:0: C0304: Final newline missing (missing-final-newline)
+methods/add.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+methods/add.py:7:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module methods.print
+methods/print.py:3:0: C0304: Final newline missing (missing-final-newline)
+methods/print.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+methods/print.py:1:0: C0116: Missing function or method docstring (missing-function-docstring)
+methods/print.py:1:14: W0613: Unused argument 'line' (unused-argument)
+************* Module methods.rem
+methods/rem.py:51:0: C0304: Final newline missing (missing-final-newline)
+methods/rem.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+methods/rem.py:6:0: W0105: String statement has no effect (pointless-string-statement)
+methods/rem.py:17:0: C0116: Missing function or method docstring (missing-function-docstring)
+methods/rem.py:17:0: R0912: Too many branches (16/12) (too-many-branches)
+methods/rem.py:1:0: W0611: Unused Fiction imported from classes.fiction (unused-import)
+methods/rem.py:2:0: W0611: Unused Schoolbook imported from classes.schoolbook (unused-import)
+methods/rem.py:3:0: W0611: Unused Scientific imported from classes.scientific (unused-import)
+methods/rem.py:4:0: W0611: Unused Language imported from classes.books (unused-import)
+************* Module main
+main.py:18:0: C0304: Final newline missing (missing-final-newline)
+main.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+main.py:1:0: W0401: Wildcard import classes.books (wildcard-import)
+main.py:7:7: W1514: Using open without explicitly specifying an encoding (unspecified-encoding)
+main.py:13:23: C0321: More than one statement on a single line (multiple-statements)
+main.py:14:26: C0321: More than one statement on a single line (multiple-statements)
+main.py:15:27: C0321: More than one statement on a single line (multiple-statements)
+main.py:7:7: R1732: Consider using 'with' for resource-allocating operations (consider-using-with)
+main.py:1:0: W0614: Unused import(s) Language, Book, ABC, abstractmethod and Enum from wildcard import of classes.books (unused-wildcard-import)
+
+-----------------------------------
+Your code has been rated at 6.05/10
+

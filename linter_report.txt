@@ -1,0 +1,69 @@
+./classes/books.py:1:1: F401 'abc.abstractmethod' imported but unused
+./classes/books.py:4:1: E302 expected 2 blank lines, found 1
+./classes/books.py:12:1: E302 expected 2 blank lines, found 1
+./classes/books.py:13:28: E231 missing whitespace after ':'
+./classes/books.py:13:43: E231 missing whitespace after ':'
+./classes/books.py:15:24: E225 missing whitespace around operator
+./classes/books.py:17:18: E211 whitespace before '('
+./classes/books.py:18:24: E225 missing whitespace around operator
+./classes/books.py:19:21: E225 missing whitespace around operator
+./classes/books.py:19:37: E225 missing whitespace around operator
+./classes/books.py:20:24: E225 missing whitespace around operator
+./classes/books.py:27:5: E301 expected 1 blank line, found 0
+./classes/books.py:31:13: E117 over-indented
+./classes/books.py:34:13: W292 no newline at end of file
+./classes/fiction.py:3:1: E302 expected 2 blank lines, found 1
+./classes/fiction.py:4:56: E231 missing whitespace after ':'
+./classes/fiction.py:4:67: E231 missing whitespace after ':'
+./classes/fiction.py:10:80: E501 line too long (116 > 79 characters)
+./classes/fiction.py:10:117: W292 no newline at end of file
+./classes/schoolbook.py:3:1: E302 expected 2 blank lines, found 1
+./classes/schoolbook.py:4:58: E231 missing whitespace after ':'
+./classes/schoolbook.py:4:69: E231 missing whitespace after ':'
+./classes/schoolbook.py:8:31: E225 missing whitespace around operator
+./classes/schoolbook.py:15:80: E501 line too long (121 > 79 characters)
+./classes/schoolbook.py:15:122: W292 no newline at end of file
+./classes/scientific.py:3:1: E302 expected 2 blank lines, found 1
+./classes/scientific.py:4:56: E231 missing whitespace after ':'
+./classes/scientific.py:4:67: E231 missing whitespace after ':'
+./classes/scientific.py:10:80: E501 line too long (125 > 79 characters)
+./classes/scientific.py:10:126: W292 no newline at end of file
+./main.py:1:1: F403 'from classes.books import *' used; unable to detect undefined names
+./main.py:1:1: F401 'classes.books.*' imported but unused
+./main.py:7:24: E231 missing whitespace after ','
+./main.py:13:15: E225 missing whitespace around operator
+./main.py:13:22: E701 multiple statements on one line (colon)
+./main.py:13:32: E231 missing whitespace after ','
+./main.py:14:17: E225 missing whitespace around operator
+./main.py:14:24: E203 whitespace before ':'
+./main.py:14:25: E701 multiple statements on one line (colon)
+./main.py:14:35: E231 missing whitespace after ','
+./main.py:15:17: E225 missing whitespace around operator
+./main.py:15:26: E701 multiple statements on one line (colon)
+./main.py:15:42: E231 missing whitespace after ','
+./main.py:16:9: E701 multiple statements on one line (colon)
+./main.py:18:13: W292 no newline at end of file
+./methods/add.py:7:13: E231 missing whitespace after ','
+./methods/add.py:9:51: E231 missing whitespace after ','
+./methods/add.py:9:64: E231 missing whitespace after ','
+./methods/add.py:9:72: E231 missing whitespace after ','
+./methods/add.py:9:80: E501 line too long (81 > 79 characters)
+./methods/add.py:11:54: E231 missing whitespace after ','
+./methods/add.py:11:67: E231 missing whitespace after ','
+./methods/add.py:11:75: E231 missing whitespace after ','
+./methods/add.py:11:80: E501 line too long (89 > 79 characters)
+./methods/add.py:13:54: E231 missing whitespace after ','
+./methods/add.py:13:67: E231 missing whitespace after ','
+./methods/add.py:13:75: E231 missing whitespace after ','
+./methods/add.py:13:80: E501 line too long (84 > 79 characters)
+./methods/add.py:15:51: W292 no newline at end of file
+./methods/print.py:1:19: E231 missing whitespace after ','
+./methods/print.py:3:24: W292 no newline at end of file
+./methods/rem.py:1:1: F401 'classes.fiction.Fiction' imported but unused
+./methods/rem.py:2:1: F401 'classes.schoolbook.Schoolbook' imported but unused
+./methods/rem.py:3:1: F401 'classes.scientific.Scientific' imported but unused
+./methods/rem.py:4:1: F401 'classes.books.Language' imported but unused
+./methods/rem.py:17:1: E302 expected 2 blank lines, found 1
+./methods/rem.py:17:13: E231 missing whitespace after ','
+./methods/rem.py:45:17: E701 multiple statements on one line (colon)
+./methods/rem.py:51:24: W292 no newline at end of file

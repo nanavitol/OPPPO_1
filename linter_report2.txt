@@ -1,0 +1,46 @@
+./classes/books.py:17:24: E225 missing whitespace around operator
+./classes/books.py:19:18: E211 whitespace before '('
+./classes/books.py:20:24: E225 missing whitespace around operator
+./classes/books.py:21:21: E225 missing whitespace around operator
+./classes/books.py:21:37: E225 missing whitespace around operator
+./classes/books.py:22:24: E225 missing whitespace around operator
+./classes/books.py:29:5: E301 expected 1 blank line, found 0
+./classes/fiction.py:3:1: E302 expected 2 blank lines, found 1
+./classes/fiction.py:4:56: E231 missing whitespace after ':'
+./classes/fiction.py:4:67: E231 missing whitespace after ':'
+./classes/fiction.py:10:80: E501 line too long (116 > 79 characters)
+./classes/fiction.py:10:117: W292 no newline at end of file
+./classes/schoolbook.py:5:58: E231 missing whitespace after ':'
+./classes/schoolbook.py:5:69: E231 missing whitespace after ':'
+./classes/schoolbook.py:19:40: W292 no newline at end of file
+./classes/scientific.py:3:1: E302 expected 2 blank lines, found 1
+./classes/scientific.py:4:56: E231 missing whitespace after ':'
+./classes/scientific.py:4:67: E231 missing whitespace after ':'
+./classes/scientific.py:10:80: E501 line too long (125 > 79 characters)
+./classes/scientific.py:10:126: W292 no newline at end of file
+./main.py:14:19: E225 missing whitespace around operator
+./main.py:14:27: W291 trailing whitespace
+./main.py:15:21: E231 missing whitespace after ','
+./main.py:16:21: E225 missing whitespace around operator
+./main.py:16:28: E203 whitespace before ':'
+./main.py:16:30: W291 trailing whitespace
+./main.py:17:21: E231 missing whitespace after ','
+./main.py:18:21: E225 missing whitespace around operator
+./main.py:18:31: W291 trailing whitespace
+./main.py:20:14: W291 trailing whitespace
+./methods/add.py:7:13: E231 missing whitespace after ','
+./methods/add.py:9:53: E502 the backslash is redundant between brackets
+./methods/add.py:12:56: E502 the backslash is redundant between brackets
+./methods/add.py:15:56: E502 the backslash is redundant between brackets
+./methods/add.py:18:51: W292 no newline at end of file
+./methods/print.py:3:24: W292 no newline at end of file
+./methods/rem.py:1:1: E265 block comment should start with '# '
+./methods/rem.py:2:1: E265 block comment should start with '# '
+./methods/rem.py:3:1: E265 block comment should start with '# '
+./methods/rem.py:4:1: E265 block comment should start with '# '
+./methods/rem.py:5:1: E265 block comment should start with '# '
+./methods/rem.py:6:1: E265 block comment should start with '# '
+./methods/rem.py:7:1: E265 block comment should start with '# '
+./methods/rem.py:8:1: E265 block comment should start with '# '
+./methods/rem.py:11:13: E231 missing whitespace after ','
+./methods/rem.py:39:17: E701 multiple statements on one line (colon)

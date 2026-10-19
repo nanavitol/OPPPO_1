@@ -1,0 +1,43 @@
+************* Module classes.books
+classes/books.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+classes/books.py:5:0: C0115: Missing class docstring (missing-class-docstring)
+classes/books.py:14:0: C0115: Missing class docstring (missing-class-docstring)
+classes/books.py:27:4: C0116: Missing function or method docstring (missing-function-docstring)
+classes/books.py:29:4: C0116: Missing function or method docstring (missing-function-docstring)
+classes/books.py:32:4: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module classes.schoolbook
+classes/schoolbook.py:19:0: C0304: Final newline missing (missing-final-newline)
+classes/schoolbook.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+classes/schoolbook.py:4:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module classes.scientific
+classes/scientific.py:10:0: C0304: Final newline missing (missing-final-newline)
+classes/scientific.py:10:0: C0301: Line too long (125/100) (line-too-long)
+classes/scientific.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+classes/scientific.py:3:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module classes.fiction
+classes/fiction.py:10:0: C0304: Final newline missing (missing-final-newline)
+classes/fiction.py:10:0: C0301: Line too long (116/100) (line-too-long)
+classes/fiction.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+classes/fiction.py:3:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module methods.add
+methods/add.py:18:0: C0304: Final newline missing (missing-final-newline)
+methods/add.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+methods/add.py:7:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module methods.print
+methods/print.py:3:0: C0304: Final newline missing (missing-final-newline)
+methods/print.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+methods/print.py:1:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module methods.rem
+methods/rem.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+methods/rem.py:11:0: C0116: Missing function or method docstring (missing-function-docstring)
+methods/rem.py:11:0: R0912: Too many branches (16/12) (too-many-branches)
+************* Module main
+main.py:14:26: C0303: Trailing whitespace (trailing-whitespace)
+main.py:16:29: C0303: Trailing whitespace (trailing-whitespace)
+main.py:18:30: C0303: Trailing whitespace (trailing-whitespace)
+main.py:20:13: C0303: Trailing whitespace (trailing-whitespace)
+main.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+
+------------------------------------------------------------------
+Your code has been rated at 7.28/10 (previous run: 6.05/10, +1.23)
+

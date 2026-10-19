@@ -1,6 +1,9 @@
 ADD;FICT;RU;2005;название1;Водальчук Михаил
-ADD;SCHOOL;EN;2006;Математика;10
-ADD;SCI;FR;2007;название3;Водальчук Михаил
+ADD;SCHOOL;EN;2006; Математика;10
+ADD;SCI;FR;2007;НаукА;Водальчук Михаил
 REM;YEAR;==;2005
 REM;LANG;FR
+ADD;SCHOOL;RU;2000;русский язык;10
+ADD;SCHOOL;;2002;русский язык2;11
+REM;LANG;RU
 PRINT

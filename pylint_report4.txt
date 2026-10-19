@@ -1,0 +1,12 @@
+************* Module classes.schoolbook
+classes/schoolbook.py:9:0: C0303: Trailing whitespace (trailing-whitespace)
+************* Module classes.scientific
+classes/scientific.py:18:0: C0301: Line too long (122/100) (line-too-long)
+************* Module classes.fiction
+classes/fiction.py:18:0: C0301: Line too long (113/100) (line-too-long)
+************* Module methods.rem
+methods/rem.py:4:0: R0912: Too many branches (16/12) (too-many-branches)
+
+------------------------------------------------------------------
+Your code has been rated at 9.65/10 (previous run: 8.77/10, +0.88)
+

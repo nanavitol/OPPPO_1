@@ -1,0 +1,6 @@
+************* Module methods.rem
+methods/rem.py:4:0: R0912: Too many branches (16/12) (too-many-branches)
+
+------------------------------------------------------------------
+Your code has been rated at 9.91/10 (previous run: 9.65/10, +0.26)
+
